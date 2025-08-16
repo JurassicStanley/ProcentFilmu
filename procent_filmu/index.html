@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator procentu filmu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Kalkulator procentu filmu</h1>
+
+      <form id="movieForm">
+        <!-- GOTOWA DŁUGOŚĆ FILMU -->
+        <div class="form-group">
+          <label>Gotowa długość filmu:</label>
+          <div class="time-inputs">
+            <input type="number" id="watchedHours" min="0" placeholder="hh" />
+            <span>:</span>
+            <input
+              type="number"
+              id="watchedMinutes"
+              min="0"
+              max="59"
+              placeholder="mm"
+            />
+            <span>:</span>
+            <input
+              type="number"
+              id="watchedSeconds"
+              min="0"
+              max="59"
+              placeholder="ss"
+            />
+          </div>
+        </div>
+
+        <!-- CAŁKOWITA DŁUGOŚĆ FILMU -->
+        <div class="form-group">
+          <label>Całkowita długość filmu:</label>
+          <div class="time-inputs">
+            <input type="number" id="totalHours" min="0" placeholder="hh" />
+            <span>:</span>
+            <input
+              type="number"
+              id="totalMinutes"
+              min="0"
+              max="59"
+              placeholder="mm"
+            />
+            <span>:</span>
+            <input
+              type="number"
+              id="totalSeconds"
+              min="0"
+              max="59"
+              placeholder="ss"
+            />
+          </div>
+        </div>
+      </form>
+
+      <!-- Pasek postępu -->
+      <div class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <!-- Wynik -->
+      <div id="result" class="result">Wpisz dane, aby zobaczyć wynik</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
